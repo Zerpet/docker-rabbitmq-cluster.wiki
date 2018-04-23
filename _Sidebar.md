@@ -1,3 +1,3 @@
-- [Home](Home)
+- [Home](wiki)
 - [Use Cases](Use%20Cases)
   - 3 node cluster
