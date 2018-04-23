@@ -1,3 +1,3 @@
 - [[Home]]
 - [[Use Cases]]
-  - 3 node cluster
+  - [[Start 3 node cluster]]
