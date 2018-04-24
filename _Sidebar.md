@@ -1,4 +1,10 @@
 - [[Home]]
 - [[Setup]]
-- [[Use Cases]]
-  - [[Start 3 node cluster]]
+  - [[Setup without Compose]] (not recommended)
+- [[Templates explained]]
+  - [[3 node cluster]]
+  - [[2 disc 1 RAM node cluster]]
+  - [[Consumer-Producer]]
+  - [[HA Proxy + 3 Node]]
+  - [[Consumer-Producer + HA Proxy + 3 Node]]
+- [[Limitations]]
