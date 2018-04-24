@@ -1,5 +1,3 @@
-# Setup
-
 This page describes how to setup and use this image. There are two options: (1) Using `docker-compose` or (2) using purely `docker`. Docker Compose is recommended over purely docker.
 
 ## Using Docker Compose
