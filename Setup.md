@@ -25,6 +25,8 @@ docker-compose -p my-cluster ps
 
 The management UI is available in all the nodes and it is forwarded to the local ports `15672-15674`.
 
+Checkout the page [[Environment variables]] and [[Templates explained]] to customize your deployment.
+
 ### Clean up
 
 Compose offers the command down to stop and remove the containers and network/s created in the project. A command as the following will do a "clean up":
