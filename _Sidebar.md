@@ -5,6 +5,6 @@
   - [[3 node cluster]]
   - [[2 disc 1 RAM node cluster]]
   - [[Consumer-Producer]]
-  - [[HA Proxy + 3 Node]]
+  - [[HA Proxy + 3-node cluster|HA-Proxy-and-3-node-cluster]]
   - [[Consumer-Producer + HA Proxy + 3 Node]]
 - [[Limitations]]
