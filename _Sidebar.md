@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Setup]]
   - [[Setup without Compose]] (not recommended)
+- [[Environment variables]]
 - [[Templates explained]]
   - [[3 node cluster]]
   - [[2 disc 1 RAM node cluster]]
